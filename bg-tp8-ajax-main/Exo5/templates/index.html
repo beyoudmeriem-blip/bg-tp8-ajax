@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons</title>
+    <!-- CSS chargé via Flask (dossier static) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="table_container">
+        <div id="form_container">
+            <div class="form_group">
+                <label class="form_label">Nom:</label>
+                <input type="text" id="form_nom" class="form_field"/>
+            </div>
+            <div class="form_group">
+                <label class="form_label">Prénom:</label>
+                <input type="text" id="form_prenom" class="form_field"/>
+            </div>
+            <div class="form_group">
+                <label class="form_label">Points:</label>
+                <input type="number" id="form_points" class="form_field"/>
+            </div>
+            <!-- Ajouter : insertion en AJAX (POST) -->
+            <button class="btn-add" onclick="doNewData()">Ajouter</button>
+            <!-- Actualiser : recharge les données depuis le serveur -->
+            <button class="btn-actualiser" onclick="actualiser()">Actualiser</button>
+        </div>
+
+        <!-- Tableau vide : les lignes sont ajoutées par le JavaScript -->
+        <table>
+            <tr>
+                <th>N°</th>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Points</th>
+                <th>Select <input type="checkbox" id="chk_all" onclick="toggleAll()"/></th>
+            </tr>
+        </table>
+
+        <div id="container_summary">
+            <p id="p1">0 ligne(s)</p>
+            <p id="p2"></p>
+            <p id="p3">Totale point(s)= 0</p>
+        </div>
+
+        <!-- Ces deux boutons reviennent à l'Exo6 (le TP les retire pour l'Exo5) -->
+        <!--
+        <div id="container_btn">
+            <button class="btn-consol" onclick="consoleTableau()">Console Tableau</button>
+            <button class="btn-del" onclick="deleteRow()">Supprimer</button>
+        </div>
+        -->
+    </div>
+
+    <!-- JavaScript chargé via Flask -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

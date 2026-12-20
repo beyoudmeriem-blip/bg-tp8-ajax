@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Données</title>
+</head>
+<body>
+    <h1>Contenu de Persons (Exo 1)</h1>
+    <table border="1">
+        <tr><th>No</th><th>Nom</th><th>Prenom</th><th>Points</th></tr>
+        <!-- Boucle Jinja sur la liste envoyée par Flask -->
+        {% for p in persons %}
+        <tr>
+            <td>{{ p.id }}</td>
+            <td>{{ p.nom }}</td>
+            <td>{{ p.prenom }}</td>
+            <td>{{ p.points }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

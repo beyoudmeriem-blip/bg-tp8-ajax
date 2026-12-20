@@ -1,0 +1,131 @@
+/* Conteneur : centré, police Calibri */
+#table_container {
+    width: 80%;
+    margin: 30px auto;
+    font-family: Calibri, Arial, sans-serif;
+    border: 1px solid #ddd;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #0079bf;
+    color: white;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #e5e5e5;
+}
+
+td {
+    padding: 8px;
+    font-size: 13px;
+    border: 1px solid #e5e5e5;
+}
+
+
+.col_number {
+    width: 60px;
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    width: 70px;
+    text-align: center;
+}
+
+/* Espace résumé */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f0f0f0;
+    padding: 6px 12px;
+    font-size: 13px;
+    color: #333;
+}
+
+#container_summary p {
+    margin: 0;
+}
+
+/* Formulaire de saisie */
+#form_container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.form_group {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.form_label {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.form_field {
+    padding: 4px;
+    border: 1px solid #aaa;
+}
+
+/* Boutons */
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 10px;
+}
+
+.btn-add,
+.btn-del,
+.btn-consol {
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.btn-add    { background-color: #00b300; }
+.btn-del    { background-color: red; }
+.btn-consol { background-color: #b8860b; }
+
+/* Ligne cochée (fonctionnalité en plus) */
+tr.selected td {
+    background-color: #fff3c4;
+}
+.btn-actualiser{
+    background-color:black;
+    height:32px;
+    cursor:pointer;
+    border:0px;
+    color:white;
+    font-weight: bold;
+}
+.col_chkbox{
+    text-align:center;
+    width:5%;
+}
+
+.col_edit{
+    text-align:center;
+    width:10%;
+}
+
+/* Garantit que l'attribut hidden cache bien les formulaires */
+[hidden]{
+    display:none !important;
+}
